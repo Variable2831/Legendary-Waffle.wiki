@@ -1,6 +1,6 @@
-Welcome to the Legendary-Waffle wiki!
+# Welcome to the Legendary-Waffle wiki!
 
-Here is a list of basic syntax, data types, functions, loops, and conditional statements.
+## Here is a list of basic syntax, data types, functions, loops, and conditional statements.
 
 1. Variable declaration and initialization:
 ```javascript
